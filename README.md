@@ -9,7 +9,7 @@ Computer Science student at the University of Calgary building software across w
 LinkedIn: [linkedin.com/in/yasir-khan30](https://www.linkedin.com/in/yasir-khan30/)
 
 ## Tech
-**Languages & frameworks:** Python • C • Java • JavaScript • React-based frameworks • Tailwind CSS • Node.js Backends • C#/.NET • Swift  
-**Cloud & DevOps:** AWS • Azure • Cloudflare • Docker • Terraform • CI/CD  
-**Systems:** Windows, macOS & Linux • Shell scripting (PowerShell, Bash)  
-**Data & AI:** SQL & NoSQL databases • LLM APIs & tool integrations • Python data & ML libraries
+**Languages:** Python • JavaScript/TypeScript • Java • C • C# • Swift • SQL  
+**Frameworks:** React-based frameworks • Node.js • .NET • Tailwind CSS  
+**AI:** AI agents & MCP • LLM & voice integrations • Machine learning (PyTorch, TensorFlow)  
+**Cloud & tools:** AWS • Azure • Cloudflare • Docker • Terraform • CI/CD • PowerShell/Bash
